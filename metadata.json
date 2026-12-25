@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON",
+  "description": "Futuristic holographic personal AI assistant with an animated Orb, multilingual Telugu/English/Hindi voice and Gemini chat, local Room history, privacy controls, and optional device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

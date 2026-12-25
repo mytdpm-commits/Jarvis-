@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ULTRON</string>
+    <string name="accessibility_service_label">ULTRON Device Control (Optional)</string>
+    <string name="accessibility_service_description">Optional user-enabled control module. Executes only explicitly confirmed actions like Back, Home, Notifications, and non-sensitive window summaries. Never reads passwords, OTPs, or banking data.</string>
+    <string name="startup_initializing">INITIALIZING ULTRON…</string>
+    <string name="startup_online">SYSTEM ONLINE</string>
+    <string name="startup_offline">AI CONNECTION UNAVAILABLE</string>
+    <string name="orb_idle_label">SYSTEM READY</string>
+    <string name="orb_listening_label">Listening…</string>
+    <string name="orb_thinking_label">ULTRON is thinking…</string>
+    <string name="orb_speaking_label">ULTRON is speaking…</string>
+    <string name="cd_orb">Interactive ULTRON AI Orb. Tap to toggle voice listening.</string>
+    <string name="cd_menu">Open navigation drawer</string>
+    <string name="cd_voice_input">Start voice input</string>
+    <string name="cd_stop_voice">Stop speaking or listening</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_copy_message">Copy response</string>
+    <string name="cd_regenerate_message">Regenerate response</string>
+    <string name="cd_speak_message">Read response aloud</string>
+</resources>
